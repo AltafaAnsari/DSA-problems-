@@ -1,0 +1,4 @@
+Original Data
+12 34 56 3 0 
+Sorted Data
+0 3 12 34 56 

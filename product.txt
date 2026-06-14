@@ -1,0 +1,3 @@
+hgshag,raju,100,5
+pgnsbn,samu,200,10
+kgskig,sanju,400,2
